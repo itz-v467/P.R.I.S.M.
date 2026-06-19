@@ -1,0 +1,52 @@
+domains:
+  legal:
+    rules:
+      - pattern: "*.gov.in"
+        trust: 0.95
+      - pattern: "*.nic.in"
+        trust: 0.95
+      - pattern: "*.judiciary.gov*"
+        trust: 0.90
+      - pattern: "*.lawreview.*"
+        trust: 0.75
+      - pattern: "*.legallyindia.*"
+        trust: 0.60
+      - pattern: "*.blog.*"
+        trust: 0.35
+      - pattern: "*"
+        trust: 0.55
+
+  finance:
+    rules:
+      - pattern: "*.rbi.org.in"
+        trust: 0.97
+      - pattern: "*.sebi.gov.in"
+        trust: 0.95
+      - pattern: "*.moneycontrol.*"
+        trust: 0.65
+      - pattern: "*.economictimes.*"
+        trust: 0.60
+      - pattern: "*.reddit.*"
+        trust: 0.20
+      - pattern: "*"
+        trust: 0.55
+
+  medical:
+    rules:
+      - pattern: "*.pubmed.*"
+        trust: 0.95
+      - pattern: "*.who.int"
+        trust: 0.93
+      - pattern: "*.nejm.org"
+        trust: 0.92
+      - pattern: "*.webmd.*"
+        trust: 0.55
+      - pattern: "*.healthline.*"
+        trust: 0.50
+      - pattern: "*"
+        trust: 0.50
+
+  general:
+    rules:
+      - pattern: "*"
+        trust: 0.70
